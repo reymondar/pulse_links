@@ -30,20 +30,33 @@ Optional:
 
 ### Quick Start
 
-1. Set environment variables:
+1. **Set up environment variables:**
+   
+   **Option A: Using .env file (Recommended)**
+   ```bash
+   # Copy the example file
+   cp .env.example .env
+   
+   # Edit .env with your actual credentials
+   # SLACK_BOT_TOKEN="xoxb-..."
+   # SLACK_CHANNEL_ID="C0123ABCD"
+   ```
+   
+   **Option B: Using export commands**
    ```bash
    export SLACK_BOT_TOKEN="xoxb-..."
    export SLACK_CHANNEL_ID="C0123ABCD"
    ```
 
-2. Run the script:
+2. **Run the script:**
    ```bash
    python news_pulse.py
    ```
 
-3. For continuous operation:
+3. **For continuous operation:**
    ```bash
-   export PULSE_AUTORUN=1
+   # Add to .env file: PULSE_AUTORUN=1
+   # Or export: export PULSE_AUTORUN=1
    python news_pulse.py
    ```
 
@@ -53,10 +66,11 @@ Optional:
 - requests
 - pytz
 - python-dateutil
+- python-dotenv (for .env file support)
 
 Install with:
 ```bash
-pip install feedparser requests pytz python-dateutil
+pip install feedparser requests pytz python-dateutil python-dotenv
 ```
 
 ## News Sources

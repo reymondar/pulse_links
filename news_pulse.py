@@ -79,6 +79,10 @@ import os, re, html, time, csv, json, hashlib, requests, feedparser, pytz
 from urllib.parse import urlparse, parse_qs, urlunparse, urlencode, quote
 from datetime import datetime, timedelta
 from dateutil import parser as dtp
+from dotenv import load_dotenv
+
+# Load environment variables from .env file
+load_dotenv()
 
 # =========================
 # Debug helper
